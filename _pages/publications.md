@@ -37,6 +37,6 @@ Donghyun Sohn, **Xiling Li**, Jennie Rogers. *Everything You Always Wanted to Kn
 
 **Thesis:**
 
-(PhD) **Xiling Li.** *Efficient, Scalable, and Trustworthy Query Evaluation for Secure Collaborative Analytics*. Northwestern University, 2026. ([School Index](https://arch.library.northwestern.edu/concern/generic_works/nv935363g?locale=en), [ProQuest Index](https://www.proquest.com/docview/3429538061/$N?sourcetype=Dissertations%20&%20Theses))
+(PhD) **Xiling Li.** *Efficient, Scalable, and Trustworthy Query Evaluation for Secure Collaborative Analytics*. Northwestern University, 2026. ([School Index](https://arch.library.northwestern.edu/concern/generic_works/nv935363g?locale=en), [ProQuest Index](https://www.proquest.com/docview/3429538061/abstract/DD43FA1E196949D6PQ/1?sourcetype=Dissertations%20&%20Theses))
 
-(Master) **Xiling Li.** *Privacy-Preserving Filter-based Feature Selection with Secure Multiparty Computation*. University of Washington, ISBN:9798569995585, 2020. ([School Index](https://digital.lib.washington.edu/researchworks/bitstream/handle/1773/46763/Li_washington_0250O_22365.pdf?sequence=1&isAllowed=y), [ProQuest Index](https://www.proquest.com/docview/2491965298/abstract/6FAB3A2C9D7B49F5PQ/1?accountid=147023))
+(Master) **Xiling Li.** *Privacy-Preserving Filter-based Feature Selection with Secure Multiparty Computation*. University of Washington, ISBN:9798569995585, 2020. ([School Index](https://digital.lib.washington.edu/researchworks/bitstream/handle/1773/46763/Li_washington_0250O_22365.pdf?sequence=1&isAllowed=y), [ProQuest Index](https://www.proquest.com/docview/2491965298/abstract/D405EE47A9744150PQ/1?sourcetype=Dissertations%20&%20Theses))
