@@ -17,6 +17,7 @@ I received my M.S. degree in Computer Science from [University of Washington](ht
 I would welcome any inquiries regarding my research. Please don't hesitate to [get in touch](mailto:xiling.li@northwestern.edu) if you're interested.
 
 ## **News**
+>**Dec 2026:** My Ph.D. Degree was conferred. <br />
 >**Nov 2026:** I have successfully defended my dissertation, titled "Efficient, Scalable, and Trustworthy Query Evaluation for Secure Collaborative Analytics". <br />
 >**Jul 2026:** I am invited to be the reviewer of [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/). <br />
 >**Jun 2026:** I will join [Dolby](https://www.dolby.com) as a research intern, working on hybrid query optimization.<br />
